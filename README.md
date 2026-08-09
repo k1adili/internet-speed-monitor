@@ -133,4 +133,4 @@ Internet_speed_monitor/
 
 ---
 
-<p align="center">ساخته شده با ☕ و 💙 برای پایش اینترنت شما</p>
+<p align="center">ساخته شده با ☕ و ❤ برای پایش اینترنت شما</p>
